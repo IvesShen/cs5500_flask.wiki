@@ -45,6 +45,10 @@ Unless otherwise stated, the response and request context data is in `json`
         Update user's name
         example json: {"name" : "John"}
 
+- Promote a user's admin status:  
+	PUT /user/promote/{public_id}
+        Update a user's admin status to be True. Only admin user can do 'get_all_users', 'get_one_user', 'create_user', 'promote_user', 'delete_user' operations.
+
 - Delete user by public_id:  
 	DELETE /user/{public_id}
 
